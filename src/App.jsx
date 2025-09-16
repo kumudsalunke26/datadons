@@ -10,30 +10,14 @@ import ContactUs from "./pages/ContactUs";
 import Login from "./pages/Login";
 import Signup from "./pages/SignUp";
 import SignUp from "./pages/SignUp";
-import "./index.css"
+import "./index.css";
+import React from "react";
 
 function App() {
   return (
-    <Router>
-      <div className="min-h-screen flex flex-col bg-gray-50">
-        <Navbar />
-        <main className="flex-1">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/navbar" element={< Navbar/>} />
-            <Route path="/footer" element={<Footer/>} />
-            <Route path="/aboutus" element={<AboutUs/>} />
-            <Route path="/contactus" element={<ContactUs/>} />
-            <Route path="/dashboard" element={<Dashboard />} />
-            <Route path="/application" element={<Application />} />
-            <Route path="/borrower/:id" element={<BorrowerDetails />} />
-            <Route path="/login" element={<Login/>} />
-            <Route path="/signup" element={<SignUp/>} />
-          </Routes>
-        </main>
-        <Footer />
-      </div>
-    </Router>
+    <>
+      <div className="bg-amber-300 ">Hello World</div>
+    </>
   );
 }
 

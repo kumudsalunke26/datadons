@@ -1,16 +1,1 @@
-/* Tailwind v5+ syntax */
-@import "tailwindcss/preflight"; /* replaces @tailwind base */
-@tailwind utilities;             /* utilities remain the same */
-
-/* Custom classes */
-.card {
-  @apply bg-white p-6 rounded-lg shadow-md;
-}
-
-.button {
-  @apply px-4 py-2 bg-fuchsia-600 text-white rounded hover:bg-fuchsia-700;
-}
-
-.logo {
-  @apply h-16;
-}
+@import "tailwindcss";
